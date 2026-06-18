@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VulnScan - Diagnóstico Automatizado de Vulnerabilidades</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="Style.css" />
+</head>
+<body>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <span class="logo-mark"></span>
+        <span class="logo-text">VulnScan</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#hero">Inicio</a>
+        <a href="#about">Quem Somos</a>
+        <a href="#product">O Produto</a>
+        <a href="#location">Localizacao</a>
+        <a href="#contact">Contato</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="#hero">Inicio</a>
+    <a href="#about">Quem Somos</a>
+    <a href="#product">O Produto</a>
+    <a href="#location">Localizacao</a>
+    <a href="#contact">Contato</a>
+  </div>
+
+  <section class="hero" id="hero">
+    <canvas id="radar-canvas"></canvas>
+    <div class="hero-grid-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-eyebrow">
+        <span class="pulse-dot"></span>
+        Sistema Ativo de Monitoramento
+      </div>
+      <h1 class="hero-headline">
+        Vulnerabilidades nao detectadas<br />
+        sao riscos <em>aceitos</em>.
+      </h1>
+      <p class="hero-sub">
+        O VulnScan e um Sistema de Diagnostico Automatizado de Vulnerabilidades desenvolvido para pequenas e medias empresas. Ele traduz diagnosticos tecnicos complexos em relatorios acessiveis, permitindo que gestores compreendam exatamente o que esta vulneravel em seu ambiente digital, sem exigir conhecimento tecnico avancado.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Solicitar Diagnostico</a>
+        <a href="#product" class="btn btn-ghost">Conhecer a Ferramenta</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-value">PME</span>
+          <span class="stat-label">Foco no mercado</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value">100%</span>
+          <span class="stat-label">Relatorios acessiveis</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value">Zero</span>
+          <span class="stat-label">Tecnicidade exigida</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Rolar</span>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Equipe</span>
+        <h2 class="section-title">Quem Somos</h2>
+        <p class="section-desc">Desenvolvido por estudantes de Tecnologia da Informacao comprometidos com a democratizacao da ciberseguranca no mercado brasileiro.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card" data-reveal>
+          <div class="team-card-bg"></div>
+          <div class="team-avatar">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="15" r="8" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M4 38c0-8.837 7.163-16 16-16s16 7.163 16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="team-name">Felipe Ferreira da Silva</h3>
+          <span class="team-role">Desenvolvedor</span>
+        </div>
+        <div class="team-card" data-reveal>
+          <div class="team-card-bg"></div>
+          <div class="team-avatar">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="15" r="8" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M4 38c0-8.837 7.163-16 16-16s16 7.163 16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="team-name">Artur Emir Zaranza D Oliveira</h3>
+          <span class="team-role">Desenvolvedor</span>
+        </div>
+        <div class="team-card" data-reveal>
+          <div class="team-card-bg"></div>
+          <div class="team-avatar">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="15" r="8" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M4 38c0-8.837 7.163-16 16-16s16 7.163 16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="team-name">Carlos Eduardo Furtado Filadelfo</h3>
+          <span class="team-role">Desenvolvedor</span>
+        </div>
+      </div>
+      <div class="institution-banner" data-reveal>
+        <div class="institution-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2L2 10v2h28v-2L16 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <rect x="4" y="12" width="4" height="14" stroke="currentColor" stroke-width="1.5"/>
+            <rect x="14" y="12" width="4" height="14" stroke="currentColor" stroke-width="1.5"/>
+            <rect x="24" y="12" width="4" height="14" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M2 26h28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="institution-text">
+          <p class="institution-name">Centro Profissional Dom Bosco (CPDB)</p>
+          <p class="institution-school">Escola Salesiana Sao Jose — Curso de Tecnologia da Informacao</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="product" id="product">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Solucao</span>
+        <h2 class="section-title">O Produto</h2>
+        <p class="section-desc">Uma ferramenta tecnica com linguagem acessivel, projetada para proteger organizacoes que nao possuem equipes de seguranca dedicadas.</p>
+      </div>
+      <div class="product-grid">
+        <div class="product-feature" data-reveal>
+          <div class="feature-number">01</div>
+          <div class="feature-icon">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="16" cy="16" r="6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/>
+              <circle cx="16" cy="16" r="2" fill="currentColor"/>
+              <path d="M16 4v4M16 24v4M4 16h4M24 16h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>O Que Faz</h3>
+          <p>O VulnScan e um scanner de vulnerabilidades focado em identificar potenciais brechas de seguranca. Por meio do mapeamento preciso de portas ativas, a ferramenta localiza pontos de exposicao que poderiam ser explorados por agentes mal-intencionados.</p>
+        </div>
+        <div class="product-feature" data-reveal>
+          <div class="feature-number">02</div>
+          <div class="feature-icon">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="6" width="24" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10 26h12M16 22v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M9 13l4 4 10-8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Como Funciona</h3>
+          <p>A ferramenta realiza escaneamentos detalhados e detecta servicos expostos nas maquinas analisadas. Para garantir estabilidade no diagnostico, o prototipo efetua a validacao individual de cada computador, assegurando precisao e confiabilidade nos resultados gerados.</p>
+        </div>
+        <div class="product-feature" data-reveal>
+          <div class="feature-number">03</div>
+          <div class="feature-icon">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 3L4 9v8c0 6.627 5.167 12.412 12 14 6.833-1.588 12-7.373 12-14V9L16 3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M11 16l3.5 3.5L21 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Por Que Importa</h3>
+          <p>Organizacoes de pequeno e medio porte frequentemente carecem de recursos e pessoal especializado em seguranca. O VulnScan auxilia na protecao contra ameacas ciberneticas sofisticadas e apoia a conformidade com legislacoes de protecao de dados, como a LGPD.</p>
+        </div>
+      </div>
+      <div class="product-terminal" data-reveal>
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="terminal-title">vulnscan — diagnostico em execucao</span>
+        </div>
+        <div class="terminal-body" id="terminal-body">
+          <div class="terminal-line"><span class="t-prompt">$</span> vulnscan --target 192.168.1.0/24 --mode full</div>
+          <div class="terminal-line t-info" id="tl-1">[INFO] Iniciando mapeamento de rede...</div>
+          <div class="terminal-line t-scan" id="tl-2">[SCAN] Detectando hosts ativos na sub-rede...</div>
+          <div class="terminal-line t-ok" id="tl-3">[OK]   14 hosts identificados</div>
+          <div class="terminal-line t-scan" id="tl-4">[SCAN] Analisando portas ativas — host 192.168.1.12...</div>
+          <div class="terminal-line t-warn" id="tl-5">[WARN] Porta 23 (Telnet) exposta — protocolo legado inseguro</div>
+          <div class="terminal-line t-warn" id="tl-6">[WARN] Porta 3389 (RDP) acessivel externamente</div>
+          <div class="terminal-line t-ok" id="tl-7">[OK]   Gerando relatorio consolidado...</div>
+          <div class="terminal-line t-done" id="tl-8">[DONE] Diagnostico concluido — 3 vulnerabilidades criticas encontradas</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="location" id="location">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Presenca</span>
+        <h2 class="section-title">Aonde Estamos</h2>
+      </div>
+      <div class="location-wrapper" data-reveal>
+        <div class="location-map-visual">
+          <div class="map-rings">
+            <div class="ring ring-1"></div>
+            <div class="ring ring-2"></div>
+            <div class="ring ring-3"></div>
+          </div>
+          <div class="map-pin">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C8.134 2 5 5.134 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.866-3.134-7-7-7z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              <circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="map-grid-lines">
+            <div class="grid-line-h"></div>
+            <div class="grid-line-h"></div>
+            <div class="grid-line-v"></div>
+            <div class="grid-line-v"></div>
+          </div>
+          <div class="map-dot dot-a"></div>
+          <div class="map-dot dot-b"></div>
+          <div class="map-dot dot-c"></div>
+        </div>
+        <div class="location-info">
+          <div class="location-coordinates">
+            <span class="coord-label">LAT</span>
+            <span class="coord-value">22.9068 S</span>
+            <span class="coord-label">LNG</span>
+            <span class="coord-value">47.0626 O</span>
+          </div>
+          <div class="location-address">
+            <div class="address-line">
+              <span class="address-icon">
+                <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10 2C7.239 2 5 4.239 5 7c0 3.75 5 9 5 9s5-5.25 5-9c0-2.761-2.239-5-5-5z" stroke="currentColor" stroke-width="1.2"/>
+                  <circle cx="10" cy="7" r="1.75" stroke="currentColor" stroke-width="1.2"/>
+                </svg>
+              </span>
+              <div>
+                <p class="address-primary">Centro</p>
+                <p class="address-secondary">Campinas, SP — Brasil</p>
+              </div>
+            </div>
+          </div>
+          <div class="location-badge">
+            <span class="badge-dot"></span>
+            Sede em Operacao
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contato</span>
+        <h2 class="section-title">Fale Conosco</h2>
+        <p class="section-desc">Preencha o formulario abaixo e nossa equipe retornara em breve.</p>
+      </div>
+      <div class="contact-layout" data-reveal>
+        <div class="contact-info-panel">
+          <h3>Entre em Contato</h3>
+          <p>Seja para adquirir nossa solucao, estabelecer uma parceria estrategica ou tirar duvidas, estamos prontos para atender sua organizacao.</p>
+          <ul class="contact-details">
+            <li>
+              <span class="contact-icon">
+                <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10 2C7.239 2 5 4.239 5 7c0 3.75 5 9 5 9s5-5.25 5-9c0-2.761-2.239-5-5-5z" stroke="currentColor" stroke-width="1.2"/>
+                  <circle cx="10" cy="7" r="1.75" stroke="currentColor" stroke-width="1.2"/>
+                </svg>
+              </span>
+              Centro, Campinas - SP
+            </li>
+            <li>
+              <span class="contact-icon">
+                <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="2" y="4" width="16" height="12" rx="2" stroke="currentColor" stroke-width="1.2"/>
+                  <path d="M2 7l8 5 8-5" stroke="currentColor" stroke-width="1.2"/>
+                </svg>
+              </span>
+              contato@vulnscan.com.br
+            </li>
+            <li>
+              <span class="contact-icon">
+                <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M3 5a2 2 0 012-2h2l2 4-2 1.5A10 10 0 0012.5 13L14 11l4 2v2a2 2 0 01-2 2C7.953 17 3 12.047 3 7V5z" stroke="currentColor" stroke-width="1.2"/>
+                </svg>
+              </span>
+              (19) 0000-0000
+            </li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Nome Completo</label>
+            <input type="text" id="name" name="name" placeholder="Seu nome completo" required />
+            <span class="field-error">Por favor, insira seu nome completo.</span>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Telefone</label>
+              <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000" required />
+              <span class="field-error">Por favor, insira um telefone valido.</span>
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com.br" required />
+              <span class="field-error">Por favor, insira um e-mail valido.</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="reason">Motivo do Contato</label>
+            <div class="select-wrapper">
+              <select id="reason" name="reason" required>
+                <option value="" disabled selected>Selecione um motivo</option>
+                <option value="acquire">Quero adquirir o produto</option>
+                <option value="partnership">Quero fazer uma parceria</option>
+                <option value="sponsor">Quero patrocinar sua empresa</option>
+                <option value="issue">Quero relatar um problema</option>
+                <option value="other">Outro</option>
+              </select>
+              <span class="select-arrow">
+                <svg viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="field-error">Por favor, selecione um motivo.</span>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Enviar Mensagem</button>
+          <div class="form-success" id="form-success">
+            <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M6.5 10l2.5 2.5 4.5-4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Mensagem recebida. Retornaremos em breve.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-mark"></span>
+          <span class="logo-text">VulnScan</span>
+        </div>
+        <p>Sistema de Diagnostico Automatizado de Vulnerabilidades para PMEs.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#hero">Inicio</a>
+        <a href="#about">Quem Somos</a>
+        <a href="#product">O Produto</a>
+        <a href="#location">Localizacao</a>
+        <a href="#contact">Contato</a>
+      </nav>
+      <p class="footer-copy">2025 VulnScan — CPDB / Escola Salesiana Sao Jose. Projeto Academico.</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-fab" href="https://wa.me/00000000000" target="_blank" rel="noopener noreferrer" aria-label="Contato via WhatsApp">
+    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.61 4.43 1.67 6.28L3 29l6.89-1.64A12.94 12.94 0 0016 29c7.18 0 13-5.82 13-13S23.18 3 16 3z" fill="#25D366"/>
+      <path d="M22.5 19.5c-.33-.17-1.95-.96-2.25-1.07-.3-.11-.52-.17-.74.17-.22.33-.85 1.07-1.04 1.29-.19.22-.38.25-.71.08-.33-.17-1.39-.51-2.65-1.63-.98-.87-1.64-1.95-1.83-2.28-.19-.33-.02-.51.14-.67.15-.15.33-.38.5-.57.17-.19.22-.33.33-.55.11-.22.06-.41-.03-.58-.08-.17-.74-1.79-1.01-2.45-.27-.64-.54-.55-.74-.56-.19-.01-.41-.01-.63-.01s-.57.08-.87.41c-.3.33-1.14 1.11-1.14 2.71s1.17 3.14 1.33 3.36c.17.22 2.3 3.51 5.57 4.92.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.62-.09 1.95-.8 2.22-1.57.28-.77.28-1.43.2-1.57-.08-.14-.3-.22-.63-.39z" fill="#fff"/>
+    </svg>
+    <span class="fab-tooltip">WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
